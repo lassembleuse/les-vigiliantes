@@ -8,6 +8,8 @@ slider: true
 
 Lundi 10 mars, nous fûmes une quarantaine à nous retrouver, paysans et simples curieux, pour discuter des moyens de reprendre la main sur ce qui est fait des terres autour de nous à partir des initiatives foncières citoyennes. 
 
+<!--more-->
+
 Ce compte-rendu vise à garder trace de ce qui a pu se dire dans la soirée, tant pour les personnes présentes que celle qui n'ont pas pu nous rejoindre.
 
 # Pourquoi y a-t-il aujourd’hui un enjeu sur le foncier ?
