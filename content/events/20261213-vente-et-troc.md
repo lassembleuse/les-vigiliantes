@@ -5,7 +5,7 @@ eventReadableDate: "Dimanche 3 décembre 2026"
 eventReadableTime: "10h-12h"
 locationStreet: "lieu dit les Rouffs"
 locationCity: "22100 Lanvallay"
-picture: "/uploads/20261213_vente.jpeg"
+picture: "/uploads/20261213_vente.jpg"
 published: true
 ---
 
