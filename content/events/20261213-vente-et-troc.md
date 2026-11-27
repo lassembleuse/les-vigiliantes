@@ -1,7 +1,7 @@
 ---
 title: "Vente et troc de plantes"
 eventDate: 2026-12-03T14:00:00Z
-eventReadableDate: "Dimanche 3 décembre 2026"
+eventReadableDate: "Dimanche 13 décembre 2026"
 eventReadableTime: "10h-12h"
 locationStreet: "lieu dit les Rouffs"
 locationCity: "22100 Lanvallay"
